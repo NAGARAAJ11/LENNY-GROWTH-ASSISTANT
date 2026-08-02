@@ -1,0 +1,91 @@
+/* ============================================
+   Lenny Growth Assistant — Claude AI Design System
+   Exact pixel-accurate palette, warmth & minimal elegance
+   ============================================ */
+
+:root {
+  /* ── Claude Signature Warm Dark Palette ──── */
+
+  /* Surface Colors */
+  --bg-primary: #222220;         /* Main Chat background */
+  --bg-secondary: #1b1b19;       /* Sidebar background */
+  --bg-tertiary: #2a2a27;        /* Cards, inputs & hover states */
+  --bg-card: #282825;            /* Message bubbles & tiles */
+  --bg-surface: rgba(34, 34, 32, 0.95);
+  --bg-hover: rgba(255, 255, 255, 0.05);
+  --bg-active: rgba(255, 255, 255, 0.08);
+
+  /* Claude Terracotta Signature Accent */
+  --accent-terracotta: #da7756;
+  --accent-coral: #e07a5f;
+  --accent-warm: #cb6847;
+  --accent-emerald: #10b981;
+  --accent-rose: #e11d48;
+
+  /* Text Hierarchy */
+  --text-primary: #ececec;
+  --text-secondary: #b4b4b0;
+  --text-tertiary: #8e8e8a;
+  --text-muted: #6e6e6a;
+  --text-accent: #da7756;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-default: rgba(255, 255, 255, 0.12);
+  --border-hover: rgba(218, 119, 86, 0.4);
+  --border-accent: #da7756;
+
+  /* Typography Fonts */
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: 'Outfit', 'Inter', sans-serif;
+  --font-serif: 'Tiempos Headline', 'Georgia', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Font Sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.95rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.6rem;
+  --text-3xl: 2.2rem;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.5);
+
+  /* Layout — Compact Sidebar (210px) */
+  --sidebar-width: 210px;
+  --header-height: 56px;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dark Custom Scrollbars — Removes white browser tracks */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1b1b19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a27;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #da7756;
+}
